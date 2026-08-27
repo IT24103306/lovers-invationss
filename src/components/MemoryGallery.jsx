@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
-import loveData from "../data/lovedata";
+import loveData from "../data/loveData.js";
 
 function MemoryGallery() {
   const [selectedIndex, setSelectedIndex] = useState(null);
